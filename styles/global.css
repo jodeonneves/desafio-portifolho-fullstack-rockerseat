@@ -21,15 +21,21 @@
     
     /*Tipografia*/
     --font-family-asap: "Asap", sans-serif;
-    --title-lg: 56px/120% var(--font-family-asap);
+    --title-lg: 50px/120% var(--font-family-asap);
     --title-md: 24px/120% var(--font-family-asap);
     --title-sm: 16px/120% var(--font-family-asap);
 
     --font-family-inconsolata:"Inconsolata", monospace;
-    --subtitle: 20px/120% var(--subtitle-incosotata);
+    --subtitle: 20px/120% var(--font-family-inconsolata);
 
     --font-family-maven:"Maven Pro", sans-serif;
     --text-md: 16px/140% var(--font-family-maven);
     --text-sm: 14px/140% var(--font-family-maven);
 
+}
+
+.container {
+    max-width: 1040px;
+    margin-inline: auto;
+    text-align: center;
 }
