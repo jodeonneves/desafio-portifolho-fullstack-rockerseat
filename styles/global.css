@@ -7,17 +7,17 @@
 :root {
     /*cores*/
     --principal-red:#E3646E;
-    --principal-red:#BB72E9;
-    --principal-red:#3996DB;
-    --principal-red:#82BC4F;
-    --principal-red:#EABD5F;
+    --principal-purple:#BB72E9;
+    --principal-blue:#3996DB;
+    --principal-gree:#82BC4F;
+    --principal-yellow:#EABD5F;
 
-    --base-gray--100:#E2E4E9;
-    --base-gray--200:#C0C4CE;
-    --base-gray--300:#878EA1;
-    --base-gray--400:#292C34;
-    --base-gray--500:#16181D;
-    --base-gray--600:#0D0E11;
+    --base-gray-100:#E2E4E9;
+    --base-gray-200:#C0C4CE;
+    --base-gray-300:#878EA1;
+    --base-gray-400:#292C34;
+    --base-gray-500:#16181D;
+    --base-gray-600:#0D0E11;
     
     /*Tipografia*/
     --font-family-asap: "Asap", sans-serif;
@@ -38,4 +38,16 @@
     max-width: 1040px;
     margin-inline: auto;
     text-align: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+.grid {
+    display: grid;
+}
+
+.grid-flow-column {
+    grid-auto-flow: column;
 }

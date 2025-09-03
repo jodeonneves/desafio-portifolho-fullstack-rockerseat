@@ -8,23 +8,24 @@
         margin-top:30px;
         margin-bottom: 60px;
         border-radius: 1000px;
-        border: solid 3px #E3646E;
+        border: solid var(--principal-blue);
     }
 
     
     p {
         font: var(--subtitle);
-        color: var(--base-gray--200)
+        color: var(--base-gray-200)
+        
     }
 
     h1 {
         font: var(--title-lg);
-        color: var(--base-gray--100);
+        color: var(--base-gray-100);
     }
 
     header span {
         font:var(--text-md);
-        color: var(--base-gray--300);             
+        color: var(--base-gray-300);             
     }
 
     #tag img {
