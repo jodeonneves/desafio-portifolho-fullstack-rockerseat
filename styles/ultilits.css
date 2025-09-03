@@ -1,0 +1,14 @@
+.divisao-topico{
+
+     &>p {        
+        font: var(--subtitle);
+        color: var(--principal-blue);
+        padding-top: 76px;
+    }
+
+    h2 {
+        font: var(--title-md);
+        color: var(--base-gray-100);
+        margin-bottom: 56px;
+    }
+}

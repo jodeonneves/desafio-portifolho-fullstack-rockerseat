@@ -2,21 +2,6 @@
     background-color: var(--base-gray-500);
 }
 
-header{
-
-     &>p {        
-        font: var(--subtitle);
-        color: var(--principal-blue);
-        padding-top: 76px;
-    }
-
-    h2 {
-        font: var(--title-md);
-        color: var(--base-gray-100);
-        margin-bottom: 56px;
-    }
-}
-
 #list-de-proj {
 
     display: grid;
@@ -48,12 +33,9 @@ header{
             font: var(--text-sm);
             color: var(--base-gray-200);
         }
-
-
     }
 
     &>div:hover {
         border: solid 2px var(--base-gray-300);
     }
 }
-
