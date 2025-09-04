@@ -20,11 +20,12 @@
 
         background-color: var(--base-gray-400);
         border-radius: 8px;
-        padding: 12px;     
+        padding: 12px;  
+        text-align: left;   
         
         strong {
             text-align: left;
-            text-transform: uppercase;
+           
             font: var(--title-sm);
             color: var(--base-gray-100);
         }

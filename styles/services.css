@@ -1,0 +1,29 @@
+#services  {
+
+    padding-top: 50px;
+    padding-bottom: 120px;
+    background-color: var(--base-gray-600);
+
+}
+
+#card {   
+    display: grid;
+    grid-auto-flow: column;
+    gap: 24px;
+
+    &>div {
+        border: solid 3px var(--base-gray-500);
+        border-radius: 8px; 
+        text-align-last: left;
+        
+        strong {
+            font: var(--title-sm);
+            color: var(--base-gray-100);
+        }
+
+        p {
+            font: var(--text-sm);
+            color: var(--base-gray-200);
+        }
+    }
+}

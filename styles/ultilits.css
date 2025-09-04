@@ -1,6 +1,6 @@
-.divisao-topico{
+.divisao-topico {
 
-     &>p {        
+    &>p {        
         font: var(--subtitle);
         color: var(--principal-blue);
         padding-top: 76px;
