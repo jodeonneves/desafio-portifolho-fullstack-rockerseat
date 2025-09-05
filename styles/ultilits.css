@@ -12,3 +12,23 @@
         margin-bottom: 56px;
     }
 }
+
+.divisao-contact {
+
+    &>p {        
+        font: var(--subtitle);
+        color: var(--principal-blue);
+        padding-top: 20px;
+    }
+
+    h2 {
+        font: var(--title-md);
+        color: var(--base-gray-100);
+        margin-bottom: 10px;
+    }
+
+    h3 {
+        font: var(--subtitle);
+        color: var(--base-gray-100);
+    }
+}

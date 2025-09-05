@@ -1,10 +1,9 @@
 #services  {
-
-    padding-top: 50px;
     padding-bottom: 120px;
     background-color: var(--base-gray-600);
 
 }
+
 
 #card {   
     display: grid;
